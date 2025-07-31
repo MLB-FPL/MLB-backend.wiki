@@ -17,8 +17,7 @@
 | 🐽 최휘 | [iamsage9346](https://github.com/iamsage9346) | UI를 스포티파이보다 부드럽게 만드는 감성 장인. 🎧<br>“내 코드에 감정을 담았다. 눈물 날걸?” |
 | 🧠 김재혁 | [jaehyeok-code](https://github.com/jaehyeok-code) | 기술 문서 덕후, Git Convention을 사랑하는 백엔드 설계자. 📐<br>“깃은 저에게 맡겨주십시오!” |
 | 🕊 김영민 | [roode1017](https://github.com/roode1017) | 이론과 실전 사이에서 밸런스를 유지하는 자. ⚖️<br>“내 세팅은 단 5분 만에 완료되지.” |
-| ⚙️ 김동현 | [Kimdonghyeon6306](https://github.com/Kimdonghyeon6306) | IntelliJ Ultimate로 무장한 실험 정신 충만 개발자. 🧪<br>“AI 관련 기술은 저에게 맡겨주십시오!” |
-| 🐸 정호종 | [LteFroggy](https://github.com/LteFroggy) | 디버깅 중 발견한 철학을 공유하는 생각 많은 개발자. 🧘‍♂️<br>“console.log는 나의 무기다.” |
+| ⚙️ 김원중 | [Kimdonghyeon6306](https://github.com/Kimdonghyeon6306) |  |
 
 <br/>
 
