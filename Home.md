@@ -13,8 +13,8 @@
 
 | 이름 | GitHub URL | 소개 메시지 |
 |:------:|:-------------:|:-------------:|
-| 👑 김재현 | [아이디](링크) | |
-| 🐽 최휘 | [아이디](링크) |  |
+| 👑 김재현 | [Kim-Jaehyun0328](https://github.com/Kim-Jaehyun0328) | |
+| 🐽 최휘 | [hwichoi0317](https//github.com/hwichoi0317) |  |
 | 🧠 김재혁 | [jaehyeok-code](https://github.com/jaehyeok-code) | 기술 문서 덕후, Git Convention을 사랑하는 백엔드 설계자. 📐<br>“깃은 저에게 맡겨주십시오!” |
 | 🕊 김영민 | [roode1017](https://github.com/roode1017) | 이론과 실전 사이에서 밸런스를 유지하는 자. ⚖️<br>“내 세팅은 단 5분 만에 완료되지.” |
 | ⚙️ 김원중 | [wjkim9](https://github.com/wjkim9) |  |
