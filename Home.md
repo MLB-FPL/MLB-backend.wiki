@@ -13,11 +13,11 @@
 
 | 이름 | GitHub URL | 소개 메시지 |
 |:------:|:-------------:|:-------------:|
-| 👑 김재현 | [codesche](https://github.com/codesche) | MoodBook 프로젝트를 담당하는 팀장입니다. ☕<br>“버그는 피할 수 없지만, 내가 팀장이라는 사실도 피할 수 없지.” |
-| 🐽 최휘 | [iamsage9346](https://github.com/iamsage9346) | UI를 스포티파이보다 부드럽게 만드는 감성 장인. 🎧<br>“내 코드에 감정을 담았다. 눈물 날걸?” |
+| 👑 김재현 | [아이디](링크) | MoodBook 프로젝트를 담당하는 팀장입니다. ☕<br>“버그는 피할 수 없지만, 내가 팀장이라는 사실도 피할 수 없지.” |
+| 🐽 최휘 | [아이디](링크) |  |
 | 🧠 김재혁 | [jaehyeok-code](https://github.com/jaehyeok-code) | 기술 문서 덕후, Git Convention을 사랑하는 백엔드 설계자. 📐<br>“깃은 저에게 맡겨주십시오!” |
 | 🕊 김영민 | [roode1017](https://github.com/roode1017) | 이론과 실전 사이에서 밸런스를 유지하는 자. ⚖️<br>“내 세팅은 단 5분 만에 완료되지.” |
-| ⚙️ 김원중 | [Kimdonghyeon6306](https://github.com/Kimdonghyeon6306) |  |
+| ⚙️ 김원중 | [아이디](링크) |  |
 
 <br/>
 
