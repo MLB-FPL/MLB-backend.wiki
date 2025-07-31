@@ -1,9 +1,9 @@
 
 ## ???은 어떤 서비스인가요?
 
-- `???`은 사용자의 감정, 상황, 독서 취향을 기반으로 맞춤형 책을 추천하고 검색할 수 있는 감정 기반 콘텐츠 검색 플랫폼입니다.
-- 사용자는 감정 기반 검색을 바탕으로 슬픔, 위로, 설렘, 분노 등의 감정을 직접 선택해 그에 맞는 도서를 추천받을 수 있습니다.
-- 독서모임과 독후감을 통해 책에 대한 서로의 관심사를 공유하며 소통할 수 있는 공간을 제공합니다.
+- `???`은 축구 드래프트
+- 축구 드래프트 합니다.
+- 점수 비교 합니다.
 
 > `???` 기능에 대한 자세한 설명은 [사용 설명서](https://github.com/MLB-FPL/MLB-backend/wiki/%F0%9F%92%A1-%EC%82%AC%EC%9A%A9-%EC%84%A4%EB%AA%85%EC%84%9C) 문서를 확인해주세요.
 
@@ -17,7 +17,7 @@
 | 🐽 최휘 | [hwichoi0317](https//github.com/hwichoi0317) |  |
 | 🧠 김재혁 | [jaehyeok-code](https://github.com/jaehyeok-code) | 기술 문서 덕후, Git Convention을 사랑하는 백엔드 설계자. 📐<br>“깃은 저에게 맡겨주십시오!” |
 | 🕊 김영민 | [roode1017](https://github.com/roode1017) | 막내 |
-| ⚙️ 김원중 | [wjkim9](https://github.com/wjkim9) |  |
+| ⚙️ 김원중 | [wjkim9](https://github.com/wjkim9) | 👍 |
 
 <br/>
 
