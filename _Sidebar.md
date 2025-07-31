@@ -8,7 +8,7 @@
 
 ## 💾 개발 기록
 
-- [📑 API 명세서](https://documenter.getpostman.com/view/31353886/2sB34mhxma#8b0aed3b-14db-4dac-a541-a902374c5d2c)
+- [📑 API 명세서](링크)
 - [[🍥 와이어 프레임|🍥-와이어-프레임]]
 - [[📚 ERD 정보|📚-ERD-정보]]
 - [[⚙️ 적용 기술|⚙️-적용-기술]]
@@ -22,27 +22,12 @@
 <summary>1주차 스프린트</summary>
 <div markdown="1">
 
-- [[🧾 WEEK 1 데일리 스크럼|🧾-WEEK-1-데일리-스크럼]]
-- [[WEEK 1 스프린트 계획|WEEK-1-스프린트-계획]]
-- [프로젝트 진행일지 2025-7-3](https://github.com/moodbook-space/moodbook-backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89%EC%9D%BC%EC%A7%80-(2025%E2%80%907%E2%80%903))
-- [프로젝트 진행일지 2025-7-4](https://github.com/moodbook-space/moodbook-backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89%EC%9D%BC%EC%A7%80-(2025%E2%80%907%E2%80%904))
-- [프로젝트 진행일지 2025-7-5](https://github.com/moodbook-space/moodbook-backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89%EC%9D%BC%EC%A7%80-(2025%E2%80%907%E2%80%905))
-- [프로젝트 진행일지 2025-7-6](https://github.com/moodbook-space/moodbook-backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89%EC%9D%BC%EC%A7%80-(2025%E2%80%907%E2%80%906))
-- [프로젝트 진행일지 2025-7-7](https://github.com/moodbook-space/moodbook-backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89%EC%9D%BC%EC%A7%80-(2025%E2%80%907%E2%80%907))
-- [프로젝트 진행일지 2025-7-8](https://github.com/moodbook-space/moodbook-backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89%EC%9D%BC%EC%A7%80-(2025%E2%80%907%E2%80%908))
-- [프로젝트 진행일지 2025-7-9](https://github.com/moodbook-space/moodbook-backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89%EC%9D%BC%EC%A7%80-(2025%E2%80%907%E2%80%909))
-- [프로젝트 진행일지 2025-7-10](https://github.com/moodbook-space/moodbook-backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89%EC%9D%BC%EC%A7%80-(2025%E2%80%907%E2%80%9010))
-- [프로젝트 진행일지 2025-7-11](https://github.com/moodbook-space/moodbook-backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89%EC%9D%BC%EC%A7%80-(2025%E2%80%907%E2%80%9011))
-
 </div>
 </details>
 
 <details>
 <summary>2주차 스프린트</summary>
 <div markdown="1">
-
-- [[🧾 WEEK 2 데일리 스크럼|🧾-WEEK-2-데일리-스크럼]]
-- [[WEEK 2 스프린트 계획|WEEK-2-스프린트-계획]]
 
 </div>
 </details>
@@ -51,18 +36,12 @@
 <summary>3주차 스프린트</summary>
 <div markdown="1">
 
-- [[🧾 WEEK 3 데일리 스크럼|🧾-WEEK-3-데일리-스크럼]]
-- [[WEEK 3 스프린트 계획|WEEK-3-스프린트-계획]]
-
 </div>
 </details>
 
 <details>
 <summary>4주차 스프린트</summary>
 <div markdown="1">
-
-- [[🧾 WEEK 4 데일리 스크럼|🧾-WEEK-4-데일리-스크럼]]
-- [[WEEK 4 스프린트 계획|4주차-스프린트-계획]]
 
 </div>
 </details>
@@ -74,11 +53,11 @@
 <div markdown="1">
 
 - [[🧾 WEEK 1 팀 회고록|🧾-WEEK-1-팀-회고록]]
-- [[👨🏻‍💻 WEEK 4 개인 회고록 김재현|👨🏻‍💻-WEEK-4-개인-회고록-김재현]]
-- [[👨🏻‍💻 WEEK 4 개인 회고록 김재혁|👨🏻‍💻-WEEK-4-개인-회고록-김재혁]]
-- [[👨🏻‍💻 WEEK 4 개인 회고록 김영민|👨🏻‍💻-WEEK-4-개인-회고록-김영민]]
-- [[👨🏻‍💻 WEEK 4 개인 회고록 김원중|👨🏻‍💻-WEEK-4-개인-회고록-김원중]]
-- [[👨🏻‍💻 WEEK 4 개인 회고록 최휘|👨🏻‍💻-WEEK-4-개인-회고록-최휘]]
+- [[👨🏻‍💻 WEEK 1 개인 회고록 김재현|👨🏻‍💻-WEEK-1-개인-회고록-김재현]]
+- [[👨🏻‍💻 WEEK 1 개인 회고록 김재혁|👨🏻‍💻-WEEK-1-개인-회고록-김재혁]]
+- [[👨🏻‍💻 WEEK 1 개인 회고록 김영민|👨🏻‍💻-WEEK-1-개인-회고록-김영민]]
+- [[👨🏻‍💻 WEEK 1 개인 회고록 김원중|👨🏻‍💻-WEEK-1-개인-회고록-김원중]]
+- [[👨🏻‍💻 WEEK 1 개인 회고록 최휘|👨🏻‍💻-WEEK-1-개인-회고록-최휘]]
 
 
 </div>
@@ -89,11 +68,11 @@
 <div markdown="1">
 
 - [[🧾 WEEK 2 팀 회고록|🧾-WEEK-2-팀-회고록]]
-- [[👨🏻‍💻 WEEK 4 개인 회고록 김재현|👨🏻‍💻-WEEK-4-개인-회고록-김재현]]
-- [[👨🏻‍💻 WEEK 4 개인 회고록 김재혁|👨🏻‍💻-WEEK-4-개인-회고록-김재혁]]
-- [[👨🏻‍💻 WEEK 4 개인 회고록 김영민|👨🏻‍💻-WEEK-4-개인-회고록-김영민]]
-- [[👨🏻‍💻 WEEK 4 개인 회고록 김원중|👨🏻‍💻-WEEK-4-개인-회고록-김원중]]
-- [[👨🏻‍💻 WEEK 4 개인 회고록 최휘|👨🏻‍💻-WEEK-4-개인-회고록-최휘]]
+- [[👨🏻‍💻 WEEK 2 개인 회고록 김재현|👨🏻‍💻-WEEK-2-개인-회고록-김재현]]
+- [[👨🏻‍💻 WEEK 2 개인 회고록 김재혁|👨🏻‍💻-WEEK-2-개인-회고록-김재혁]]
+- [[👨🏻‍💻 WEEK 2 개인 회고록 김영민|👨🏻‍💻-WEEK-2-개인-회고록-김영민]]
+- [[👨🏻‍💻 WEEK 2 개인 회고록 김원중|👨🏻‍💻-WEEK-2-개인-회고록-김원중]]
+- [[👨🏻‍💻 WEEK 2 개인 회고록 최휘|👨🏻‍💻-WEEK-2-개인-회고록-최휘]]
 
 
 </div>
@@ -104,11 +83,11 @@
 <div markdown="1">
 
 - [[🧾 WEEK 3 팀 회고록|🧾-WEEK-3-팀-회고록]]
-- [[👨🏻‍💻 WEEK 4 개인 회고록 김재현|👨🏻‍💻-WEEK-4-개인-회고록-김재현]]
-- [[👨🏻‍💻 WEEK 4 개인 회고록 김재혁|👨🏻‍💻-WEEK-4-개인-회고록-김재혁]]
-- [[👨🏻‍💻 WEEK 4 개인 회고록 김영민|👨🏻‍💻-WEEK-4-개인-회고록-김영민]]
-- [[👨🏻‍💻 WEEK 4 개인 회고록 김원중|👨🏻‍💻-WEEK-4-개인-회고록-김원중]]
-- [[👨🏻‍💻 WEEK 4 개인 회고록 최휘|👨🏻‍💻-WEEK-4-개인-회고록-최휘]]
+- [[👨🏻‍💻 WEEK 3 개인 회고록 김재현|👨🏻‍💻-WEEK-3-개인-회고록-김재현]]
+- [[👨🏻‍💻 WEEK 3 개인 회고록 김재혁|👨🏻‍💻-WEEK-3-개인-회고록-김재혁]]
+- [[👨🏻‍💻 WEEK 3 개인 회고록 김영민|👨🏻‍💻-WEEK-3-개인-회고록-김영민]]
+- [[👨🏻‍💻 WEEK 3 개인 회고록 김원중|👨🏻‍💻-WEEK-3-개인-회고록-김원중]]
+- [[👨🏻‍💻 WEEK 3 개인 회고록 최휘|👨🏻‍💻-WEEK-3-개인-회고록-최휘]]
 
 
 </div>
