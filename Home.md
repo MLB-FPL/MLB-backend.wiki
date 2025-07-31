@@ -25,8 +25,7 @@
 
 - 프로젝트 전체 과정을 `GitHub` 내에서 관리하려고 노력했어요.
   - 백로그 등록 → Issue 등록 → Pull Request → CI/CD 동작 → 배포 완료 과정을 따랐어요.
-  - 🔗 [MoodBook Github](https://github.com/orgs/moodbook-space/repositories), [MoodBook GitHub Wiki](https://github.com/moodbook-space/moodbook-backend/wiki), [MoodBook GitHub Projects](https://github.com/orgs/moodbook-space/projects/6/views/7)
-
+  - 🔗 [MLB Organization](https://github.com/MLB-FPL)
 - 효율적인 협업을 위해 컨벤션을 정했어요.
   - 그라운드 룰, 커밋 컨벤션, 이슈 컨벤션, PR 컨벤션 등 최대한 자세히 규칙을 정했어요.
   - 🔗 [커밋, 이슈, PR 컨벤션](https://github.com/moodbook-space/moodbook-backend/wiki/%F0%9F%93%9C-%ED%98%91%EC%97%85-%EA%B0%80%EC%9D%B4%EB%93%9C)
