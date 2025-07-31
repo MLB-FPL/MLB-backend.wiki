@@ -5,7 +5,7 @@
 - 사용자는 감정 기반 검색을 바탕으로 슬픔, 위로, 설렘, 분노 등의 감정을 직접 선택해 그에 맞는 도서를 추천받을 수 있습니다.
 - 독서모임과 독후감을 통해 책에 대한 서로의 관심사를 공유하며 소통할 수 있는 공간을 제공합니다.
 
-> `???` 기능에 대한 자세한 설명은 [사용 설명서](https://github.com/moodbook-space/moodbook-backend/wiki/%F0%9F%92%A1-%EC%82%AC%EC%9A%A9-%EC%84%A4%EB%AA%85%EC%84%9C) 문서를 확인해주세요.
+> `???` 기능에 대한 자세한 설명은 [사용 설명서](https://github.com/MLB-FPL/MLB-backend/wiki/%F0%9F%92%A1-%EC%82%AC%EC%9A%A9-%EC%84%A4%EB%AA%85%EC%84%9C) 문서를 확인해주세요.
 
 <br/>
 
