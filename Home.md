@@ -17,7 +17,7 @@
 | 🐽 최휘 | [hwichoi0317](https//github.com/hwichoi0317) |  |
 | 🧠 김재혁 | [jaehyeok-code](https://github.com/jaehyeok-code) | 기술 문서 덕후, Git Convention을 사랑하는 백엔드 설계자. 📐<br>“깃은 저에게 맡겨주십시오!” |
 | 🕊 김영민 | [roode1017](https://github.com/roode1017) | 막내 |
-| ⚙️ 김원중 | [wjkim9](https://github.com/wjkim9) | 👍 |
+| ⚙️ 김원중 | [wjkim9](https://github.com/wjkim9) | 오늘도 성장한다. |
 
 <br/>
 
