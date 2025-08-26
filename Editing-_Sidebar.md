@@ -21,6 +21,7 @@
 - [[WebSocket|기능-WebSocket]]
 - [[ElasticSearch|기능-elasticsearch]]
 - [[드래프트|기능-드래프트]]
+- [[채팅 및 검색|기능-채팅 및 채팅 검색]]
 
 ## ⛹🏻 주간 스프린트
 
