@@ -20,7 +20,7 @@
 - [[매칭|기능-매칭]]
 - [[WebSocket|기능-WebSocket]]
 - [[ElasticSearch|기능-elasticsearch]]
-- [[ㅇㅇㅇ|기능-ㅇㅇㅇ]]
+- [[드래프트|기능-드래프트]]
 
 ## ⛹🏻 주간 스프린트
 
