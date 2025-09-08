@@ -1,4 +1,4 @@
-# Fantasy11 프로젝트  
+# Fantasy11 서비스 (MLB팀)
 
 ## [[✨ 프로젝트 소개|Home]]
 
